@@ -1,0 +1,4 @@
+inventory.db
+supplier_contacts.json
+__pycache__/
+.env
